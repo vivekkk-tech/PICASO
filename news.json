@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:50:16.147Z",
+  "updated_at": "2026-12-03T02:56:35.471Z",
   "edition": "PICASO — Daily Finance Brief",
   "status": "live",
   "stories": [
@@ -28,16 +28,64 @@
       "image": "https://bfsi.economictimes.indiatimes.com"
     },
     {
-      "section": "M&A",
-      "title": "India Inc announced M&A deals worth USD 54.7 bn in 2017: Report - IBEF",
-      "what": "India Inc announced M&A deals worth USD 54.7 bn in 2017: Report &nbsp;&nbsp; IBEF",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Potentially positive",
+      "section": "STARTUPS",
+      "title": "Funding and acquisitions in Indian startup this week [Nov 03- Nov 08] - Entrackr",
+      "what": "Funding and acquisitions in Indian startup this week [Nov 03- Nov 08] &nbsp;&nbsp; Entrackr",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Mixed / needs context",
+      "model": "Review purchase price, funding, synergies and accretion/dilution.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTHdGNnlxb19OQjBvZjBUYS1MUnFOMTE2alFiZDlIbnJyTGhUV290YnpIcjlSOWQ3bXRDT2RfaFh6TkY2WF9NVE0yQlVfMWRpNGlCMjZ6dWkxN1AzWXRQcmgwTzh3MDNEcU9WTkFKbWgtLUFBRjZsVE5OSVdSRlU4U2F4NmlTcWc3dkRlZjhqLWNKSURkckk1VEh5WEt2ZHRoRDdGZTF5UlZzYlZyVHRHZS15Ni1DSGdVdmF6bDNSb2IzLXfSAcMBQVVfeXFMTkx3RjZ5cW9fTkIwb2YwVGEtTFJxTjExNmpRYmQ5SG5yckxoVFdvdGJ6SHI5UjlkN210Q09kX2hYek5GNlhfTVRNMkJVXzFkaTRpQjI2enVpMTdQM1l0UHJoME84dzAzRHFPVk5BSm1oLS1BQUY2bFROTklXUkZVOFNheDZpU3FnN3ZEZWY4ai1jSklEZHJJNVRIeVhLdmR0aEQ3RmUxeVJWc2JWclR0R2UteTYtQ0hnVXZhemwzUm9iMy13?oc=5",
+      "image": "https://entrackr.com"
+    },
+    {
+      "section": "STARTUPS",
+      "title": "Fractal Analytics’ muted IPO debut signals persistent AI fears in India - TechCrunch",
+      "what": "Fractal Analytics’ muted IPO debut signals persistent AI fears in India &nbsp;&nbsp; TechCrunch",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Mixed / needs context",
       "model": "Do not change the model automatically; identify the economic driver first.",
       "reading_time": "20",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYjJIbFBESHdFRHJEajJGN2hWbWx6VTNnb2padV81a0w2VlBhVGNBSmR5UGlWcUVCSnA0ZVEtd1dnOEZRcXlMUzJIZEYxMGxmbEhQOXpncnQ1LUY5SHEzb0hzZmRHYWtaMVlWVkZFMzBrY1RhQVZuT2Nidzc3ZlhNMEJWMFV6ZlVFcUtsblZmWTUxV3JlLTVtem8zbDh5OXZjYTUydkJR?oc=5",
-      "image": "https://www.ibef.org"
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVFp1ME5FUjh3WXlrS0ZUVnBDLS13Z1BoRi1qaVIxOEdjYVM4dUFNMHF6Tlp4N0cxZGJmOW9OMldHY0E4N1UwQnNZaGJrWHQzZm1rV000YUpkTEtMQkM5SkRjQmd6MkN2YW9WLTY0djllWVFVYkRlRmFZVGtKckVuTjNRSFplLTdIa1NwY01XN0libVNmanRtNGtsMTFoZ0hsaDRHNXNxVHI?oc=5",
+      "image": "https://techcrunch.com"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Oil surge spoils market rally - IndiaIPO",
+      "what": "Oil surge spoils market rally &nbsp;&nbsp; IndiaIPO",
+      "why": "The story matters if it changes earnings expectations, risk appetite or a key market variable.",
+      "impact": "Mixed / needs context",
+      "model": "Do not change the model automatically; identify the economic driver first.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5VaG9tNURSelhDa3k3VWI0RWtoN20tNG9hX1dMdE5ud2ZEVXcxVVlkWGRVVkxLRVFLNk1ySGlEdVhnMGpVY1NUemV2N1pubTdVaGdTWmhIRE5ud0hkMzJWM193dm5BOURYYUNIXzRSejZDb28?oc=5",
+      "image": "https://www.indiaipo.in"
+    },
+    {
+      "section": "STARTUPS",
+      "title": "Bengaluru accounts for 36.3% of India's native AI startup funding: Report - ETHRWorld.com",
+      "what": "Bengaluru accounts for 36.3% of India's native AI startup funding: Report &nbsp;&nbsp; ETHRWorld.com",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Mixed / needs context",
+      "model": "Do not change the model automatically; identify the economic driver first.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNzBOMkFQZzRqWWVZOGo3UnFtWlJkMGpqVm5sb3VLcktjUE5UR1d5enZUNzA5S2oxelp0OUM5MHYwU3VncnJwLU5RZHcwQXl3UWZnd2pMbnl6eW85SGNUSnBObXZiYlBKcDFmOVozQ3Uxa0E0WGpURURXRUlFelZwd19zOGtFY0d5b0RnNGxzUnNKZ25DWXVRdk1MTnE4T18xNzY5Yk93RVFjZWpMSTRWWGt2eFZfOWVHTVZybktKZ0x6NGkyaWFuaWZCLUxObWfSAdQBQVVfeXFMTk1pN2sxOEJjMWx1OVZVMHlDN05Gb1JTS1JZZWhpQVV4dTdFV3ZRMWtkalg3TldUaVE0Nm45S3lQcmxGc3VzcXdoaFNubnhyMzJfSGxkV2M3Q2YxSjBlWHhSaTRsLXo2UlhlOFpHYkpxNllSY1cySnYtdlNORk1MdUIxS0ZMVTU1MkotanB4N0s2WXRHaXlROGNnZWJnZE1Ka3g4QTVsV0ljSTluU05faExRMU9nMEJYRVlFQ2xXellfbVdEVFRQblpVbUJZMkEzeGM0NVE?oc=5",
+      "image": "https://hr.economictimes.indiatimes.com"
+    },
+    {
+      "section": "STARTUPS",
+      "title": "Indian startups' funding winter persists, 72% decline in 2023: Report - Business Standard",
+      "what": "Indian startups' funding winter persists, 72% decline in 2023: Report &nbsp;&nbsp; Business Standard",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Potentially negative",
+      "model": "Do not change the model automatically; identify the economic driver first.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYjdZQ2tQSi1FMWV4aE5qV2FLbkF5TkZ4N2syRDFBS1RwUDFaZE4wOHNxUHZsWmZ3UEF6OFl4RlkwczJsZUdnMWRQSk9haDZ4alZCbEpPRUFQNmgtaXBBY01UTUYyVDBlRHUtbV9hRU9rMHQ1MWpzQzh5MFVDdGQ0NmlLRFEzbThrVlJobVRnRVVUNHM2ak5mNUZoSlU1MFJPcGdhUWk4RzBPYWphU0JuUDlTb19uNm5oVG5uN0c2ak4yYWpOS1RRRzNQaU1nSEJ2ZDhrODZR0gHbAUFVX3lxTE5LbnpIT293MkhhLVE0MG5tRUlnbUtNcjJWemc3YkZ6N2tRWDhoSG45MG1kWm1SdlVmdXR0X1d3eUVkY2xoMmdMN0JMcldBVVNMMnhjSDNfZGwyeGxsVGZIV0cyM3RSREFJX2dGb1cwTG05X19CYmx5ZkFkRXFPZG5pYVRnUTB0ZUh1YS1ldjN2N1ZRRXUwMl9tWkN6Wk8wTXIxYW5QUVFwTmFFa3dKVGgxbDJBRlBfbXd2VjdwQ0czM05SRzluZG9RNFpSd0xBUHpncHpQdjJEMkliYw?oc=5",
+      "image": "https://www.business-standard.com"
     },
     {
       "section": "STARTUPS",
@@ -53,26 +101,14 @@
     },
     {
       "section": "STARTUPS",
-      "title": "Bengaluru accounts for 36.3 pc of India’s native AI startup funding: report - People Matters - HR News",
-      "what": "Bengaluru accounts for 36.3 pc of India’s native AI startup funding: report &nbsp;&nbsp; People Matters - HR News",
+      "title": "Indian startups raised over $25 Bn in 2022: Entrackr Report - Entrackr",
+      "what": "Indian startups raised over $25 Bn in 2022: Entrackr Report &nbsp;&nbsp; Entrackr",
       "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
       "impact": "Mixed / needs context",
       "model": "Do not change the model automatically; identify the economic driver first.",
       "reading_time": "20",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMEVoTGZtQ1AzeFRNaUhrU0gtLWM2UDRCaWV1dlA3b3U0UWF6UVhudGpXeThJcVhNSmJ1YmdZeEs4X1lRTmVzN29yeHRBN1lqSEpmMDR4TFJaTlhsQ1VxNHFTdjMxc0NpZk95azZFaU5GUXdBcGhDajk5WUVvU290QUNJbWQ2SXUzUkMtZzh0V0NaTXV4NmZ4UmpCVUgtNTRPRnlyWFZhS1pEczhUQnpDa29nc2otY0hoOFBqZmpqZkVEeUtRZ0VnVVZTZXByZw?oc=5",
-      "image": "https://www.peoplematters.in"
-    },
-    {
-      "section": "STARTUPS",
-      "title": "Indian startups raise $6.7 Bn in H1 amid IPO buzz: Entrackr Report - Entrackr",
-      "what": "Indian startups raise $6.7 Bn in H1 amid IPO buzz: Entrackr Report &nbsp;&nbsp; Entrackr",
-      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
-      "impact": "Mixed / needs context",
-      "model": "Do not change the model automatically; identify the economic driver first.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLWRnN21yM092UVpwMkhVdXdlQnhMS1NYMTBudnZ5bWRGUFZQdUhYWWRFdm83NUh0T1cyOGhmU2hRM1BMTnZlTC13bmNsbE9zbC1xNWwyWG43QVRFdHdNS29temZpaUFwczhrYXRUM1ZxVTBBUjlHZFA0aUM3SUcwMElybDJDVEhrSWVTQ1JNWm5yMnJjR25GWGdWbFVzUV9nWjJuTXdnT216clVNaFVyclVJb2hJcGtWMXfSAboBQVVfeXFMTy1kZzdtcjNPdlFacDJIVXV3ZUJ4TEtTWDEwbnZ2eW1kRlBWUHVIWFlkRXZvNzVIdE9XMjhoZlNoUTNQTE52ZUwtd25jbGxPc2wtcTVsMlhuN0FURXR3TUtvbXpmaWlBcHM4a2F0VDNWcVUwQVI5R2RQNGlDN0lHMDBJcmwyQ1RIa0llU0NSTVpucjJyY0duRlhnVmxVc1FfZ1oybk13Z09tenJVTWhVcnJVSW9oSXBrVjF3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEU1VFdQYnBmZi1yYzFISXRCdXVjSEFha2lYZjNGekphUFJQMzNHVmxOaWNseHR4MnRmRXVjbkpBUGQxYWo4azcweDJxSzRrT2xuczdDZ1JTeldaMm85RWRTTEdUeGFoUXFfdkhyWF9nRHA2LWllNGtBWGN3Q054dGpmV3VsTmEyYVZTeks5MjXSAZABQVVfeXFMTWhFNVRXUGJwZmYtcmMxSEl0QnV1Y0hBYWtpWGYzRnpKYVBSUDMzR1ZsTmljbHh0eDJ0ZkV1Y25KQVBkMWFqOGs3MHgycUs0a09sbnM3Q2dSU3pXWjJvOUVkU0xHVHhhaFFxX3ZIclhfZ0RwNi1pZTRrQVhjd0NOeHRqZld1bE5hMmFWU3pLOTI1?oc=5",
       "image": "https://entrackr.com"
     },
     {
@@ -89,63 +125,27 @@
     },
     {
       "section": "STARTUPS",
-      "title": "Indian startups raised over $25 Bn in 2022: Entrackr Report - Entrackr",
-      "what": "Indian startups raised over $25 Bn in 2022: Entrackr Report &nbsp;&nbsp; Entrackr",
+      "title": "India to have over 150 unicorns by 2025, startups to employ 3.25 million people: Report - Moneycontrol.com",
+      "what": "India to have over 150 unicorns by 2025, startups to employ 3.25 million people: Report &nbsp;&nbsp; Moneycontrol.com",
       "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
       "impact": "Mixed / needs context",
       "model": "Do not change the model automatically; identify the economic driver first.",
       "reading_time": "20",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaEU1VFdQYnBmZi1yYzFISXRCdXVjSEFha2lYZjNGekphUFJQMzNHVmxOaWNseHR4MnRmRXVjbkpBUGQxYWo4azcweDJxSzRrT2xuczdDZ1JTeldaMm85RWRTTEdUeGFoUXFfdkhyWF9nRHA2LWllNGtBWGN3Q054dGpmV3VsTmEyYVZTeks5MjXSAZABQVVfeXFMTWhFNVRXUGJwZmYtcmMxSEl0QnV1Y0hBYWtpWGYzRnpKYVBSUDMzR1ZsTmljbHh0eDJ0ZkV1Y25KQVBkMWFqOGs3MHgycUs0a09sbnM3Q2dSU3pXWjJvOUVkU0xHVHhhaFFxX3ZIclhfZ0RwNi1pZTRrQVhjd0NOeHRqZld1bE5hMmFWU3pLOTI1?oc=5",
-      "image": "https://entrackr.com"
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWURxaThxeThmMlk4UE1pYUEyRVo5MnhlXzQzLWNHLXVTdEEzZ0RFMHNzclEtTlV3NVlld0dONmJKMXFEUXdUTmw2UzVVYzk2SkZZbUM5bERleTNTLXMtNVpZeXJ1WXFnMFFvOFBQMUJSSHJkUHNnZXFVRUZ5YnhrQWxsbjh4a09Yd25NX05FNWNlUzFJRnhVLXBoajQySlVNTjV4Q05lYjRLN3QwX3ZpVGZDR19mR2dTSmtfV1RLdVYzODB4ekp4X2gzblFRa0JERV9QTG50bV_SAd4BQVVfeXFMUGM0MmQtNE5IZ3R4VXlSbExWUHNJaEJEVnROSWtuN3ZYMmdlczBsaFdDOTRyeVNEeTBHY0VpcTdJeElDWlRvUTBDTUVQZ1ptN1ZuUGRnSFRKY0tSRUFpTjFpd3FkLWxLYzktQko1Mlh2Q0txdklhQnFfS3BHclI2SWlZaWlVTkFVV0VMcGZXOHZBaGllVk1rdVBfOTVkYlFseEZHdktfajFfcldjdDZEdHdiVm1laWVhN2FDcFgwbUlrVm9mbDdKYzJOSjI2UE43Q3F0LVZhVENZb2lUZlRB?oc=5",
+      "image": "https://www.moneycontrol.com"
     },
     {
-      "section": "MARKETS",
-      "title": "Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains - India Infoline",
-      "what": "Stock Market Today: Sensex Surges 1188 Points, Nifty Nears 26,000; Infosys and Adani Enterprises Lead Gains &nbsp;&nbsp; India Infoline",
-      "why": "The story matters if it changes earnings expectations, risk appetite or a key market variable.",
-      "impact": "Mixed / needs context",
+      "section": "STARTUPS",
+      "title": "India most active IPO market in 2025; 20 VC-backed startups listed publicly, 28 profitable unicorns: Repor - The Economic Times",
+      "what": "India most active IPO market in 2025; 20 VC-backed startups listed publicly, 28 profitable unicorns: Repor &nbsp;&nbsp; The Economic Times",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Potentially positive",
       "model": "Do not change the model automatically; identify the economic driver first.",
       "reading_time": "20",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWnVhSUNvcl9tYmlmVU9VSDRzY0cxdFRHRFE2SnI4LUk1dEhsMm9UNHEyVlpra1VmQUZaWnFpQmJRREJfbGNGS0UxNWZqV296RC0wbmtzd0lseG01OFNHU3RHdXMxaEhXaWRseWJkN1Uzb3ZCeUFUd3BiTUhnY2JkdEEzaVRqVTRYUlpNLTRzNnNtaTh6ekRLbUVDRGZqSE53a05IVlYyRUktVHZtN243Q2g5cUZVVTBuc05uNGdvUEVnY1p6U1FkYzE3ZjJ1dXdmdERSdENxLWdlamxnaFc0?oc=5",
-      "image": "https://www.indiainfoline.com"
-    },
-    {
-      "section": "MARKETS",
-      "title": "Sensex opens 400 points lower, Nifty below 26,000; Infosys down 2% - India Today",
-      "what": "Sensex opens 400 points lower, Nifty below 26,000; Infosys down 2% &nbsp;&nbsp; India Today",
-      "why": "The story matters if it changes earnings expectations, risk appetite or a key market variable.",
-      "impact": "Mixed / needs context",
-      "model": "Do not change the model automatically; identify the economic driver first.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObFUtU3ZyZ1ViV1RhVkdfNFJaZ1FQMWxkdV84Y3pJMWVuRjctVnVRRjB1T0xWTmtDR0hoOVZlWnFzTDVndzA5bWM5cGFuYVEweFVNbFI1b1ZzM3BzM1FJUHg5TVVqRlRTeERsWllBY1JBd1JSZzlXdHlYVGY0TlBHX29lR2lmTHJCeExuVVVXMVBYdnp3VU41NXB3WFRpWFZ6dGJvT3hhSjVZYXJHVG9kV09POUtPOWdxa3VGaGhuYk4wVzh6QXB4ZnFRLU8wX2NRMVpDbDdCY3J2cm1U0gHiAUFVX3lxTE9MVXVBbnB3RXk4ajY0VThpTU1WUWdVMHB3MHhKU1laQW5DNTd3dTVYR3VETk11Y0xNQ29oYW5xUngweGFJc0hwbkFFM1dhTHQ1UFJxUVpFMFJaVmJtbHhGdk4xb2xJakJ3eXk0amRBSWNfQ0NTd2ZHUks3S081MHN6N0E2RFFHMEh6T1ZsMkQ2SHZzeHpkLU5CUFFTaHROU3FGejNvWGhscnpyZFVZR1VJZ2Zya0JVblY1N2FDVk1abmRlR09admJidlptZDhoeW9sR3BCOXZINTgwRFJiQ3pSeVE?oc=5",
-      "image": "https://www.indiatoday.in"
-    },
-    {
-      "section": "PAINT",
-      "title": "Asian Paints, Berger, Kansai Nerolac: What to expect from paint stocks as festive season nears, oil stays elevated - Upstox",
-      "what": "Asian Paints, Berger, Kansai Nerolac: What to expect from paint stocks as festive season nears, oil stays elevated &nbsp;&nbsp; Upstox",
-      "why": "Paint earnings are sensitive to demand, input costs and competitive intensity.",
-      "impact": "Mixed / needs context",
-      "model": "Review COGS and EBITDA-margin assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNckc1TkF2bjVOTUJTWTM1a24zZGMwR0ZRLWJDb1ZwMWUtOGU5U0pWdXN2VDM5WVdIdng0MTRBcFNVLThsME9RMzEtR2ZDbjh0OFFEV1NXblQyejhKZllnOENNWm5veE5jSUNocXdLMmJRVzFLUDR3S0xlRmhhMGVEYXFHVjdpaEo3aEVWeHR1Ym44YklyU1N0bl9uSXdhMmNhS3loaFZfYUtMd0Yxcko5Z2JjTjJLaS1ibFRFOEdJcEM2UDViZEo0X3NtUmEyU1l2SEh1WFhRZ1RWc0dCaWJNc0tRcV9RRzNfdzRDRzJhVXpPaFZ2U1ZJ?oc=5",
-      "image": "https://upstox.com"
-    },
-    {
-      "section": "PAINT",
-      "title": "Birla Opus shakes up Indian paint industry as demand slump hits market leaders - Fortune India",
-      "what": "Birla Opus shakes up Indian paint industry as demand slump hits market leaders &nbsp;&nbsp; Fortune India",
-      "why": "Paint earnings are sensitive to demand, input costs and competitive intensity.",
-      "impact": "Potentially negative",
-      "model": "Review volume and revenue-growth assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRFgwQ1BRNllFX00wbDBWX1ZWc01YSEY4c1dTYTNmS2dVSE9qcUxfbEhqaERNU2hPeWdnQVVrZ0tyeG56c1NFSGpkQ0FMTkpvN2lfYVBXc2R2SWtySzJQVFB6Tk1xbnZTSnFOamREVVo5V3JSMW10bV8tNTIwMXhKM2V5NHFxQ3FWVnNzT1I4NWwtZWJNRUdpN1k3d2VhSi1FZVN4MzZqVGtDdUo0bnhzZ2tUTThKWGhkMHhVWlVqUDk1N2kxVjRN0gHUAUFVX3lxTFBYa21Zcnh4SVBQRUVYR214MW83VFhEVW1vUW5FS09vbDZWZHZNS1dONTdmMlBrai1FTXkwaFlwYk4wakQxaFZGZnBNUS1GZ01NSkxqakpxcGkzN1lESVNIWVFDajg2NTkzS0pvM0Rkd2NGMWRQbnJOZ05oS1V3WjJqLVBEbXF3MmhvYmJOMzJQSkFzSWN5T245bnlLNzR4emt0RE0ydFAtbXJQSDU3Z1hpMGVkTTh2aTZjSWdqTXFXTHIzWTJabDV1RjJWcjllY3NGRHBK?oc=5",
-      "image": "https://www.fortuneindia.com"
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQZUtiMzRwRU1hVWMxOFFlUHptbDdKaVIyQldPTkdmRTFMQVJBSlhvNUVHU0lqdEc3VGZtMDdhUVd0VGx1TF9mWG42d0pyc1cxTzNxTTgybjFZOXZ1SzRMTVZFY0RKQ0RZYTJoN2RLdWFQNFdKajZITVBueUpvMGhkZUxpM0lXSEloU3diQ0Yyd3UyaWh2eThNU2FNZTJiWnBPcmpQQk9pM3o4WTlMc2w3cjBQU01scXpWZkFVVGl0Sy10MDJyeExSdXlyMEkzbVVrdWYxMldNVmFSdEk4TE9WMVVwaUtDcFlxU2lvQWswaUM4LWo3Uy1raEFjZVpkV1FsMG5RSFo4al8walh3Y1pOZVlOVdIBmAJBVV95cUxQRFF1T0tMWUgyeVFGNnctYWhmQjZYUjNjbDY5Z01NdW5ZamVLZ1VOZjFmMzNfaG9LNnlYSm1SdXB4UjQyODZzb2tvZERRMkRibU5fd0VQYTBlTERsLWd3UmlyUVVKMm1UX0FLSGh4U1RHYW05WDVKSkcxTWxmV096MDZ4VTIwVTg5cDZ6UThvUjN0T3MxcWtkS0VoRFVJQlNoT3paNGpmUk1pNDFPWEhiSDhlbS1CdjN3YU9Xa3NDbkNKZ0g5Rk41cldKOU9EUWY5MDd2eTFyY3QzbWpXT1J0dk1NOUhIT0NXZ01rcUNmX3I2UmE3VV9vdEVuMF8tcUo0YlpNdXlxNUFzazZOQlRGZVVDYkpjQTVx?oc=5",
+      "image": "https://m.economictimes.com"
     }
   ],
   "cfa": {
