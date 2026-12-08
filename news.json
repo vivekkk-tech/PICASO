@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-07T14:01:12.316Z",
+  "updated_at": "2026-12-08T14:48:05.838Z",
   "edition": "PICASO — Daily Finance Brief",
   "status": "live",
   "stories": [
+    {
+      "section": "STARTUPS",
+      "title": "India records two fintech unicorns, two IPOs and seven acquisitions in H1 2026: Report - bfsi.economictimes.indiatimes.com",
+      "what": "India records two fintech unicorns, two IPOs and seven acquisitions in H1 2026: Report &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Potentially positive",
+      "model": "Review purchase price, funding, synergies and accretion/dilution.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONnpab2tlVVBYSU9xekxPbzhiLUN6YVlOMVByNUFyVGVRakNnUnI4aHQ3Mm85Q01wVkRpVUltR3l5akxkLWIzT0hFWWpVXzlTakhkamUxcWVGR0M2Z09xLUNQRS1LeFF1ZlFwVHNmTmxiMUtlbWZFMGJzLW5BT1I5Y1FSbU94cmdyd2tDcmUzc2ZXRnFMM2QwZ1pILUZLWkxPYTZJRlNKZ21tNmZOVUw4UmZ3d1VaTXJSMHVpQVZ0SmlSU3ppTkJ4V09wLUE3NmVJWG5LMWlTaEp3U2xhbTZz0gHkAUFVX3lxTFBCVlQxRVFEampFUWhWLWxDTnhPY1lKNmtZMWVVYVJ1VmZHSlZqNUpvZFFJSy1rMXRjNUNTbmg5cnM3RUdRRWVubEZ2M2lnSEJSS3NlTWJ3TDJoeG1qdlF1WUlkOS1PUGJYMFpzc2M5X24xTjRkbmdUZHhVN2pzMW5LRjhCSnp3aXR0YkFLcV9uSTJLYWNiWTJkWmpOLTZVNl9rWjdlRE92eHV1T3JxX3hKUm1ZTUpKTjlYZ2tCVWwxOE5BN1VkLVdLeGcwd29zcnNpN1dmQ1ZOeUFNZnIwbHhqb3hwMA?oc=5",
+      "image": "https://bfsi.economictimes.indiatimes.com"
+    },
     {
       "section": "M&A",
       "title": "Can cheaper bank funding spark India's next M&A cycle after RBI move? - Business Standard",
@@ -41,18 +53,6 @@
     },
     {
       "section": "M&A",
-      "title": "Mergers and acquisitions offer India Inc an opportunity but success hinges on execution in line with a business strategy - Livemint",
-      "what": "Mergers and acquisitions offer India Inc an opportunity but success hinges on execution in line with a business strategy &nbsp;&nbsp; Livemint",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Potentially positive",
-      "model": "Review WACC and rate-sensitive assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORUE5ZEwzTjA1THVfZTdwNnM3LU1VMUd0UHZVZ0NkeTc5VW9abkswTVhzdlZ1S3FDc1hkRGFadFRCWkhXVlNuUTZZREQ2ZGRpVzFlalBmc0NMd3VnS2ZlZWkxc09sR0YzM2tpMHlDd1l0RHBlMS1nR1BuX0tkTEI1SWpoMkdKWVRXS2dWcmtVNEVnSjdHNzczQzB1XzBZaWVKVVBIb05mSWdnS2Q4X3ppVW1fVXdJU0xqenRrMmJPcUZzU05WR1laR0FmS3JKZVpCMVpTUld0LUo1MHlQOEVOZHh1bUbSAeoBQVVfeXFMTVJ0SmtDd08xZzJXTFcweS1hdFFHUllNU2JxR2hOanJIOTd4NXBQM2NxZUEzcnpaWlVKZkx0Qlg1SDE1cnpKUmdjaWF1T1luQkRBWmtnQndvSVF1U0hpcmMwQlc5dm16QldRSmZETjg1ZXpnWndVa25iWWdXd2JMQW5FWFN2NExmNFZMMENmWGZQQkpBQ1ZjYm5SNW9IcXFNMmY4YWNxT0NDLXFxbEtqMlRrNVpQOWMxcDI1MVJudUlLX1M3YTdiT1VUVXRWOGc0a1NmN1VXbVd5RzQtVzZjUkZiSXJXLXZTdDdR?oc=5",
-      "image": "https://www.livemint.com"
-    },
-    {
-      "section": "M&A",
       "title": "India's M&A deal value reaches $60.2 billion in 2025, BFSI adds the largest share: Report - bfsi.economictimes.indiatimes.com",
       "what": "India's M&A deal value reaches $60.2 billion in 2025, BFSI adds the largest share: Report &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -65,18 +65,6 @@
     },
     {
       "section": "M&A",
-      "title": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge - Fortune India",
-      "what": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge &nbsp;&nbsp; Fortune India",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Potentially positive",
-      "model": "Review WACC and rate-sensitive assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjZ0X3ZHNVZtbzFPbURyNVNKRkZQdjU1clozV1BQZlZOU0N2TTgya3JlUVhjeUxWRW8wTFVlLXFpUlFMOGpzdlc0cy1pRTB6MThCem9ZY2k0akQ4R2N4ZVBlRGFLUzZMTUh1cVBQZ2x6UktVRVl5T0xYSW5CMDU1S0o1OTRiNjY0T3B5LU5hUThqN3ZzazY4eEMzUURSY1VvZVVlSzA1emVXM3V5SlBwLThOWHhKdmlId2NUNmJkV2k1VnozWjRaRDJTSUpVSUJZVHQzQmgtUEJDQdIB5wFBVV95cUxNWVhXUkxrbFhtSHA0NzZGTHdtR01TTmRBcWNLX3h2SVA0RGE4SnJQZFFwb3hSZXRWRTFLeU5BN1p4c3dUWEZuV3Fpdjk4VDZZbllwV3FoZG4wUFNUeXBlWFZzNVZsRmZLTjZ0MEFVb3JrOXdGQ0NhcW1OWUo3bzJKWS01UUx6MGpzR2FyMWRvNWNLd013dFg0cWltU25md25XQ3ZFcm51Yzk2RWFhd05udVFwbFRmZldmMksySDhuREh1NkRjMEFKQ2ZKdXZPNkVHaDlMeldYNWNZVmFLRG14LWlNTVh4Smc?oc=5",
-      "image": "https://www.fortuneindia.com"
-    },
-    {
-      "section": "M&A",
       "title": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report - The New Indian Express",
       "what": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report &nbsp;&nbsp; The New Indian Express",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -86,6 +74,18 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjFyNGlTUEdzQ1dzSjdjVjh4NVNjYkdRcXhiUVhLaGwwRV9OVmczc3o4WG5QWlY3STdqMXZGUkgwc1hxeS1HTW9md3BJb0k4M2lWaWRJVmZRQzUwRXU1NTV4YTRVcTVMRnN1RkdWd1BsbkRtb1c5RUZFalJfekhHNDVTTW1NMW9vb3VkTTVXR0tlNkk4VGphZTBwVkZ0VmVoUl9tS2R0aktGSGI3V0RtajNKMkhyUdIBwwFBVV95cUxNNXFTbXMwclhGZndQU21oTEZXSVAzZlNMUUJfX1BQY3h1OTBkWmFwVHd3ZDlxaVJkd3FrNElieG1mVVlMZXI3bExza3JlODUwV010bWQxMEdxNUNqaFh0OWt5eWRVckw4VnNYNVdXRWxrOUE1NWRINGxoTmFLZ09jREp0TlZVZ3Z0d0l1eUpKSzQ5NWJ4OG43UUJ1SW5IYXRfOEZwRUhjWUdTQ3hoVVBsUjdCUzlmbEhjM3hpS3NDUlFDZ2s?oc=5",
       "image": "https://www.newindianexpress.com"
+    },
+    {
+      "section": "M&A",
+      "title": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge - Fortune India",
+      "what": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge &nbsp;&nbsp; Fortune India",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Potentially positive",
+      "model": "Review WACC and rate-sensitive assumptions.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjZ0X3ZHNVZtbzFPbURyNVNKRkZQdjU1clozV1BQZlZOU0N2TTgya3JlUVhjeUxWRW8wTFVlLXFpUlFMOGpzdlc0cy1pRTB6MThCem9ZY2k0akQ4R2N4ZVBlRGFLUzZMTUh1cVBQZ2x6UktVRVl5T0xYSW5CMDU1S0o1OTRiNjY0T3B5LU5hUThqN3ZzazY4eEMzUURSY1VvZVVlSzA1emVXM3V5SlBwLThOWHhKdmlId2NUNmJkV2k1VnozWjRaRDJTSUpVSUJZVHQzQmgtUEJDQdIB5wFBVV95cUxNWVhXUkxrbFhtSHA0NzZGTHdtR01TTmRBcWNLX3h2SVA0RGE4SnJQZFFwb3hSZXRWRTFLeU5BN1p4c3dUWEZuV3Fpdjk4VDZZbllwV3FoZG4wUFNUeXBlWFZzNVZsRmZLTjZ0MEFVb3JrOXdGQ0NhcW1OWUo3bzJKWS01UUx6MGpzR2FyMWRvNWNLd013dFg0cWltU25md25XQ3ZFcm51Yzk2RWFhd05udVFwbFRmZldmMksySDhuREh1NkRjMEFKQ2ZKdXZPNkVHaDlMeldYNWNZVmFLRG14LWlNTVh4Smc?oc=5",
+      "image": "https://www.fortuneindia.com"
     },
     {
       "section": "M&A",
@@ -113,43 +113,43 @@
     },
     {
       "section": "M&A",
-      "title": "M&A deals in India drop 10% to 793 in 2023: PwC report - Livemint",
-      "what": "M&A deals in India drop 10% to 793 in 2023: PwC report &nbsp;&nbsp; Livemint",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Mixed / needs context",
-      "model": "Do not change the model automatically; identify the economic driver first.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUHgtdUpvRFhyNk1ua3ZreXh1QVkzSDRFMDgxRmRXYnpjUlRRS0piZ3hvSV8wZHV1NU1BamtkUGxsYi1yVFVyWERYN3BJMzZ6aHVsWlN0OXZEbF9rdE1IeVdNbE90VzVHSmFVTW9FRXc3ejNkakZMY3ZkUDFiNk4yckduYmxkclpnX29qNmlrZWRXZkM3MWhWbzd6Nm12RkVseTdKZmFZT0pyR2oz0gGyAUFVX3lxTE5WWEdtdFhVbHdwZVpJZnNUamRaSW5sWVQ5U0c0SlNJWEVUU2pSOVRxV1l4RmZwVm9Qel9OM3NaMkFIWTZYSURYUTNGVm1Sc2lRU01leWhER3ZHSWJSWW5qSHNYTGs3VDhoNGxRT1VQTG5vR2MzVVo4ZFJTWnhSbHBNejRRbkJtb19lR3p0REV6ajV1dDU3MzRxSG1POXdmWm5jX0NLVjk4ODJmVnZKZjFmaEE?oc=5",
-      "image": "https://www.livemint.com"
-    },
-    {
-      "section": "M&A",
-      "title": "Big-ticket M&A deals drive India Inc’s over $25 billion corporate consolidation in 2025 - The Financial Express",
-      "what": "Big-ticket M&A deals drive India Inc’s over $25 billion corporate consolidation in 2025 &nbsp;&nbsp; The Financial Express",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Potentially positive",
-      "model": "Review WACC and rate-sensitive assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPalBxXzdLbTZpWFZ2R2FtWF9wakNYcWxiUTlXQTNmcE5rTVgybnE0eU9fMFdUanBzR3BNdzBLUjZwTlNIdG0xTmRHemV1N2RxOTVBWjYwZWNLRjg4emNyOE03bFhvWlptLTJzbTZYWm1kaE42c3p6bGFIR2ppSVozeDFxWVA1MFJ1TUptc1VuZHVXZy11bFJqSURJRHBkaEtIRU85bzc3UWcySjN0S2NrYm1GUG9kX2hvMmFaV2xsbEZVamlZRERxbDJkSkR2dzhvcEhXekVwSUNTLVHSAeIBQVVfeXFMUFIySHE4TkxUU3l5bEp5TDY5Y1pyRjFJWnRMRVVvbnRoaTRQQzJDbjNGTEJLdElZSkhBNURYd2pqYW1UblBlOUQyVUpQdDlnWDdTTEV6am9jZXpwXzVHRUhsMDZPOTJaS3JaTC1SYXJLM2lrQWlEcUhKOHYwWTcxV0RPM3l4Mndydm0wUHJjYTE2T3FydVNhVkFUVzBsd3RNYnRXTFBQMUdobGtpRHRuMjNuOUwzdEpxQXhWUUpKLXlxTXJzRFdJMVg3RkJLNS1XS3RvR0FuVmRZMU5DOUpKMmREZw?oc=5",
-      "image": "https://www.financialexpress.com"
-    },
-    {
-      "section": "M&A",
-      "title": "Merger and Acquisition Deal Value In India Drops 27% In 2023: Report - NDTV Profit",
-      "what": "Merger and Acquisition Deal Value In India Drops 27% In 2023: Report &nbsp;&nbsp; NDTV Profit",
+      "title": "Post-event report: mergers and acquisitions in India: is India the last oasis of hope in a global slowdown? - International Bar Association | IBA",
+      "what": "Post-event report: mergers and acquisitions in India: is India the last oasis of hope in a global slowdown? &nbsp;&nbsp; International Bar Association | IBA",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
       "impact": "Mixed / needs context",
       "model": "Review purchase price, funding, synergies and accretion/dilution.",
       "reading_time": "20",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3JfdkxMMnhObklzZWM0ZGVBcmxFcnAyVlBQR0R3T1dhcUNjSTNFS3FpZmFmcUVaTzY1TzZFUXlpWFFfRmJEVzJpSG94blByUnlfcFJKTTI4eEpEMXZTa25rSkc3OUk0SFY5ZTB6czZ5anZKLWptVUhRRzNWMk9jZ0RZT3RIUWVFOFl5WDFfYXBZb1pIdTdySjFUN0FqOER1anUwLVZXRk5xSVpHb0l5NtIBuAFBVV95cUxPLThicS01dDFfN2lXOVhJWnMyODBXUVM2UktNRW9IMmN5YUNRN04wUzY2M1ZrbUhlRUpqZmRScTZvWVZKUlJpUXY5N1F1UnhYVXR1aWVnNVM4SnRMaFJWSVlGYU5kZnA2cTl0ZjhaYWIyUDZnYXotcVZkbnpBV3lWSUFSWm1NLUtBNXpFWjFhTEllZVZYS25mcl9DTDI1UHY2czFNN1ducjEwV2xrSkJ0WmFVRllXeHlr?oc=5",
-      "image": "https://www.ndtvprofit.com"
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGxmbXJtNVB1LTJBeDRJS052eFh1eldDUTRRSGh2M01mNTJwR0c2Y0x2cUZKMnFpZ1gtd2t1b1k2LW5vQWV5Zm9lR1JVX2ZmZllQRkY4OTBLbFpuRmlvTGlQQk9pemZocS1hSU9mMXZsX1hiaW1SUVRRUjhybjJOTm4wTFBsNEM4eHljZnZZQTloR3Z3VFNVMDlmVFRnVERFUWc?oc=5",
+      "image": "https://www.ibanet.org"
+    },
+    {
+      "section": "M&A",
+      "title": "India M&A deal value hits record high at $112.8 bn in 2021: Report - VCCircle",
+      "what": "India M&A deal value hits record high at $112.8 bn in 2021: Report &nbsp;&nbsp; VCCircle",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Potentially positive",
+      "model": "Do not change the model automatically; identify the economic driver first.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFBYekJFSjhHb3JBclpWaHlmTWdEbXFYZ1pic1R1MkZYajE0QlB6OFlzeEdRcE5yVTlwSzV6OUtVbjFlbFhWOGhZejIxUXRyUWxVZmZUTmt5S05heUphcGRib2laWFFjNGc5cUJ0SVJrYlFUTEJFSUdMZnhOeEZJZDNJZHRsTlo5SlHSAZIBQVVfeXFMTkctbWtCeFdEUmlKY0ctWWRPSXpYQk9BLWdfLUppZ3ZkMWxZMFBGLUpZQ1R6VC0wSWJ3U3lBXzhFV2lyNjVMMzRXc01mU012QklnTWZRakxrbWI1cXBqX0FfUElTU2RHYlZ1OFNJSHZCa194Tzc3QThQWkVGa0t5elJfQ1RJZ1pCRTBsXzBSZkxkckE?oc=5",
+      "image": "https://www.vccircle.com"
+    },
+    {
+      "section": "M&A",
+      "title": "Overseas Mergers and Acquisition for Corporate Development in India - TaxGuru",
+      "what": "Overseas Mergers and Acquisition for Corporate Development in India &nbsp;&nbsp; TaxGuru",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Mixed / needs context",
+      "model": "Review WACC and rate-sensitive assumptions.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVW55VVpoTUxrbzlQU0tkRkV3NWJoODJBc1VtdzNtcWJJaVpxaWNZZ3RJUWxIMlJjRGlEaHBRY3MwcGl2X1BrNU9TRUNXejVmc1BEQTZkMXVYdHoyWXFFZFFyTVdaM0t6SWd6NGR1QlRGTXg2cG9ZZ2N1TlVjVTJYcnNfQnpoenpEdTZRbGtHS3lBOGkzTkRj?oc=5",
+      "image": "https://taxguru.in"
     }
   ],
   "cfa": {
-    "concept": "M&A Valuation",
+    "concept": "DCF",
     "explanation": "Translate the headline into an economic driver instead of reacting to the headline itself.",
     "application": "Identify the affected assumption, change it only if the evidence supports it, then run a sensitivity test."
   },
