@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T14:48:05.838Z",
+  "updated_at": "2026-12-09T17:12:30.033Z",
   "edition": "PICASO — Daily Finance Brief",
   "status": "live",
   "stories": [
@@ -89,6 +89,18 @@
     },
     {
       "section": "M&A",
+      "title": "India’s BFSI sector records 54 acquisitions in FY26 as deal activity accelerates: Tracxn - bfsi.economictimes.indiatimes.com",
+      "what": "India’s BFSI sector records 54 acquisitions in FY26 as deal activity accelerates: Tracxn &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Potentially positive",
+      "model": "Review WACC and rate-sensitive assumptions.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQank5YWJaa0xIZ2VqTjMtR1JmYzZQQnNOOUNWOFhiZGlodi1tUUdPVFpMXzU1cU9aUWd1eVBDRGtxZXIyZ0NzaXc4ZGktWDZTb3lGMnJxUzZmN29WMDl3dVBaRzJMR3YyYi1YWHBRSW4wdVlBODVpR1Z3bXRqcXBqWDhjWjVydTczMlFUcG81RTJMV0Q3elRwVUdDbDFhNTZ6OWViUThiMC1mV0hIMUMzNHVXVzNrV3BOenVoWjFHS3cwd0hmNk5ZdnJsLThUTU5uc0pXQ3JsUXlkd9IB3wFBVV95cUxNMTZOQ3J3NllucnZwb08xWDhiUVNWajZLT1BxYS1yTVJjV2NPRjd4TmkxUDJwaU9SaGp5S1JCMU00QmR0cXdCWUhCY19FLTR6Tzd3dHFxMmlrdE9mYWlMNlJxc1VnSXFPbkJQN2g2V1dVRU5UbWlqOU9sQ3ZtdWZBbXNjN2hkMW10UTFmUGZORjdQdF9CT1JFcy1PbVZ1MGpKVXlyT2FRc3VKcGhqSm1aTVpPeDRaRmh3ZG5TczdadC1oYm9HVXdzOWpoSW9kcUxYU0RfVWxHX0ZMLUxUYXNR?oc=5",
+      "image": "https://bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "section": "M&A",
       "title": "Why M&A Activity Is Rising in India and What Is Driving Corporate Deals - Business Viewpoint Magazine",
       "what": "Why M&A Activity Is Rising in India and What Is Driving Corporate Deals &nbsp;&nbsp; Business Viewpoint Magazine",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -134,18 +146,6 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdFBYekJFSjhHb3JBclpWaHlmTWdEbXFYZ1pic1R1MkZYajE0QlB6OFlzeEdRcE5yVTlwSzV6OUtVbjFlbFhWOGhZejIxUXRyUWxVZmZUTmt5S05heUphcGRib2laWFFjNGc5cUJ0SVJrYlFUTEJFSUdMZnhOeEZJZDNJZHRsTlo5SlHSAZIBQVVfeXFMTkctbWtCeFdEUmlKY0ctWWRPSXpYQk9BLWdfLUppZ3ZkMWxZMFBGLUpZQ1R6VC0wSWJ3U3lBXzhFV2lyNjVMMzRXc01mU012QklnTWZRakxrbWI1cXBqX0FfUElTU2RHYlZ1OFNJSHZCa194Tzc3QThQWkVGa0t5elJfQ1RJZ1pCRTBsXzBSZkxkckE?oc=5",
       "image": "https://www.vccircle.com"
-    },
-    {
-      "section": "M&A",
-      "title": "Overseas Mergers and Acquisition for Corporate Development in India - TaxGuru",
-      "what": "Overseas Mergers and Acquisition for Corporate Development in India &nbsp;&nbsp; TaxGuru",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Mixed / needs context",
-      "model": "Review WACC and rate-sensitive assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVW55VVpoTUxrbzlQU0tkRkV3NWJoODJBc1VtdzNtcWJJaVpxaWNZZ3RJUWxIMlJjRGlEaHBRY3MwcGl2X1BrNU9TRUNXejVmc1BEQTZkMXVYdHoyWXFFZFFyTVdaM0t6SWd6NGR1QlRGTXg2cG9ZZ2N1TlVjVTJYcnNfQnpoenpEdTZRbGtHS3lBOGkzTkRj?oc=5",
-      "image": "https://taxguru.in"
     }
   ],
   "cfa": {
