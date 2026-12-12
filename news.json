@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T19:59:01.877Z",
+  "updated_at": "2026-12-12T18:47:24.994Z",
   "edition": "PICASO — Daily Finance Brief",
   "status": "live",
   "stories": [
@@ -65,18 +65,6 @@
     },
     {
       "section": "M&A",
-      "title": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report - The New Indian Express",
-      "what": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report &nbsp;&nbsp; The New Indian Express",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Potentially positive",
-      "model": "Do not change the model automatically; identify the economic driver first.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjFyNGlTUEdzQ1dzSjdjVjh4NVNjYkdRcXhiUVhLaGwwRV9OVmczc3o4WG5QWlY3STdqMXZGUkgwc1hxeS1HTW9md3BJb0k4M2lWaWRJVmZRQzUwRXU1NTV4YTRVcTVMRnN1RkdWd1BsbkRtb1c5RUZFalJfekhHNDVTTW1NMW9vb3VkTTVXR0tlNkk4VGphZTBwVkZ0VmVoUl9tS2R0aktGSGI3V0RtajNKMkhyUdIBwwFBVV95cUxNNXFTbXMwclhGZndQU21oTEZXSVAzZlNMUUJfX1BQY3h1OTBkWmFwVHd3ZDlxaVJkd3FrNElieG1mVVlMZXI3bExza3JlODUwV010bWQxMEdxNUNqaFh0OWt5eWRVckw4VnNYNVdXRWxrOUE1NWRINGxoTmFLZ09jREp0TlZVZ3Z0d0l1eUpKSzQ5NWJ4OG43UUJ1SW5IYXRfOEZwRUhjWUdTQ3hoVVBsUjdCUzlmbEhjM3hpS3NDUlFDZ2s?oc=5",
-      "image": "https://www.newindianexpress.com"
-    },
-    {
-      "section": "M&A",
       "title": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge - Fortune India",
       "what": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge &nbsp;&nbsp; Fortune India",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -86,6 +74,18 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjZ0X3ZHNVZtbzFPbURyNVNKRkZQdjU1clozV1BQZlZOU0N2TTgya3JlUVhjeUxWRW8wTFVlLXFpUlFMOGpzdlc0cy1pRTB6MThCem9ZY2k0akQ4R2N4ZVBlRGFLUzZMTUh1cVBQZ2x6UktVRVl5T0xYSW5CMDU1S0o1OTRiNjY0T3B5LU5hUThqN3ZzazY4eEMzUURSY1VvZVVlSzA1emVXM3V5SlBwLThOWHhKdmlId2NUNmJkV2k1VnozWjRaRDJTSUpVSUJZVHQzQmgtUEJDQdIB5wFBVV95cUxNWVhXUkxrbFhtSHA0NzZGTHdtR01TTmRBcWNLX3h2SVA0RGE4SnJQZFFwb3hSZXRWRTFLeU5BN1p4c3dUWEZuV3Fpdjk4VDZZbllwV3FoZG4wUFNUeXBlWFZzNVZsRmZLTjZ0MEFVb3JrOXdGQ0NhcW1OWUo3bzJKWS01UUx6MGpzR2FyMWRvNWNLd013dFg0cWltU25md25XQ3ZFcm51Yzk2RWFhd05udVFwbFRmZldmMksySDhuREh1NkRjMEFKQ2ZKdXZPNkVHaDlMeldYNWNZVmFLRG14LWlNTVh4Smc?oc=5",
       "image": "https://www.fortuneindia.com"
+    },
+    {
+      "section": "M&A",
+      "title": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report - The New Indian Express",
+      "what": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report &nbsp;&nbsp; The New Indian Express",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Potentially positive",
+      "model": "Do not change the model automatically; identify the economic driver first.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVjFyNGlTUEdzQ1dzSjdjVjh4NVNjYkdRcXhiUVhLaGwwRV9OVmczc3o4WG5QWlY3STdqMXZGUkgwc1hxeS1HTW9md3BJb0k4M2lWaWRJVmZRQzUwRXU1NTV4YTRVcTVMRnN1RkdWd1BsbkRtb1c5RUZFalJfekhHNDVTTW1NMW9vb3VkTTVXR0tlNkk4VGphZTBwVkZ0VmVoUl9tS2R0aktGSGI3V0RtajNKMkhyUdIBwwFBVV95cUxNNXFTbXMwclhGZndQU21oTEZXSVAzZlNMUUJfX1BQY3h1OTBkWmFwVHd3ZDlxaVJkd3FrNElieG1mVVlMZXI3bExza3JlODUwV010bWQxMEdxNUNqaFh0OWt5eWRVckw4VnNYNVdXRWxrOUE1NWRINGxoTmFLZ09jREp0TlZVZ3Z0d0l1eUpKSzQ5NWJ4OG43UUJ1SW5IYXRfOEZwRUhjWUdTQ3hoVVBsUjdCUzlmbEhjM3hpS3NDUlFDZ2s?oc=5",
+      "image": "https://www.newindianexpress.com"
     },
     {
       "section": "M&A",
@@ -125,15 +125,15 @@
     },
     {
       "section": "M&A",
-      "title": "Overseas Mergers and Acquisition for Corporate Development in India - TaxGuru",
-      "what": "Overseas Mergers and Acquisition for Corporate Development in India &nbsp;&nbsp; TaxGuru",
+      "title": "Merger and Acquisition Deal Value In India Drops 27% In 2023: Report - NDTV Profit",
+      "what": "Merger and Acquisition Deal Value In India Drops 27% In 2023: Report &nbsp;&nbsp; NDTV Profit",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
       "impact": "Mixed / needs context",
-      "model": "Review WACC and rate-sensitive assumptions.",
+      "model": "Review purchase price, funding, synergies and accretion/dilution.",
       "reading_time": "20",
       "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVW55VVpoTUxrbzlQU0tkRkV3NWJoODJBc1VtdzNtcWJJaVpxaWNZZ3RJUWxIMlJjRGlEaHBRY3MwcGl2X1BrNU9TRUNXejVmc1BEQTZkMXVYdHoyWXFFZFFyTVdaM0t6SWd6NGR1QlRGTXg2cG9ZZ2N1TlVjVTJYcnNfQnpoenpEdTZRbGtHS3lBOGkzTkRj?oc=5",
-      "image": "https://taxguru.in"
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3JfdkxMMnhObklzZWM0ZGVBcmxFcnAyVlBQR0R3T1dhcUNjSTNFS3FpZmFmcUVaTzY1TzZFUXlpWFFfRmJEVzJpSG94blByUnlfcFJKTTI4eEpEMXZTa25rSkc3OUk0SFY5ZTB6czZ5anZKLWptVUhRRzNWMk9jZ0RZT3RIUWVFOFl5WDFfYXBZb1pIdTdySjFUN0FqOER1anUwLVZXRk5xSVpHb0l5NtIBuAFBVV95cUxPLThicS01dDFfN2lXOVhJWnMyODBXUVM2UktNRW9IMmN5YUNRN04wUzY2M1ZrbUhlRUpqZmRScTZvWVZKUlJpUXY5N1F1UnhYVXR1aWVnNVM4SnRMaFJWSVlGYU5kZnA2cTl0ZjhaYWIyUDZnYXotcVZkbnpBV3lWSUFSWm1NLUtBNXpFWjFhTEllZVZYS25mcl9DTDI1UHY2czFNN1ducjEwV2xrSkJ0WmFVRllXeHlr?oc=5",
+      "image": "https://www.ndtvprofit.com"
     },
     {
       "section": "M&A",
