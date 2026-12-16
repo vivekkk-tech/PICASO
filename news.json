@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T23:40:37.872Z",
+  "updated_at": "2026-12-16T14:44:57.409Z",
   "edition": "PICASO — Daily Finance Brief",
   "status": "live",
   "stories": [
@@ -25,6 +25,18 @@
       "reading_time": "20",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOdWwzQTdYRjRXc3pqd1RQdlJXbG5fRjd4N2FjMTByNy16SEdKUjNnODh6M3NsVW9qZ19pSS1NaFZadDJwOC0yckV0Tk5xNlQ3Yk1ubjhRZjZLcDlGRGRxbDkwbmFMdEJGRVpXaTlwQmQtTnZ4d2tkSXFCdkNqSVJoN28tbFBaSEt5Y2F6ck5aVU1YaEQ4VFdNd0lGRU53c1YxQnlZZUZPQVRzeVVkM0RERDVlS3E1WVFKVUp0eVFxdGUtRDBISmUzRktKUlpoVkhqVUNQM3QyWmctUdIB3wFBVV95cUxNVlZ0UGIzSGxuZEhVZlpWbkVrTE5NNTE5dHg5dzhoR09SVDFsWXJ0MTB1cjd2d0tBNjhiZmJrODdfR2o0NnlGZ3BnZjJZR25Pc0NOQ0NhbzlBVTNuTDEyeTd4VWlYZWlPdFFUaEVlQVJJQ2NWZi01MzVrcXh6TG1kaFlHR1JQbi03azdBUDVDLW5OLVVLSmVHQ2tmc2FJWlAxc1dqblA3OXFoQ3laWEpKb0wtVHdWWkg2eHNhUXJfMWN5UjVwUmx3VlQxUFhmdXJPRGdDODZib3pJY1k2bzI4?oc=5",
+      "image": "https://www.business-standard.com"
+    },
+    {
+      "section": "MARKETS",
+      "title": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% - Business Standard",
+      "what": "Stock Market Close: Sensex ends volatile trade 143 pts down; Nifty at 25,901; Nifty Pharma up 1.2% &nbsp;&nbsp; Business Standard Stock Market Today Highlights: Sensex plunges 923 points, Nifty settles below 25,700 &nbsp;&nbsp;…",
+      "why": "The story matters if it changes earnings expectations, risk appetite or a key market variable.",
+      "impact": "Mixed / needs context",
+      "model": "Do not change the model automatically; identify the economic driver first.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbEVjMElOREVHakdNcXBfaXQ0bnk5cW42V1NER2JVZXFMMEcyVW53OGQ0YVAwTEp2aXVBS0xwZjVIV2M5aEZELWdGTzNkQ0s4R1hlS1d6aXF3cWw3RjVVSzFuYkN1bFEzRzV3RklYM3lhUm9qMGc2b0JPSzZ0TlR3TGg2QlROdE40UnU4dEVreGJZMVFJQm5HdTgyLUI2UzdKd1A2S2FVaDJjeHl5Z1RKWXdIOXVWNUNTdEh0RkdYQnl6eXVOWXpuejYxUzhMa3Zyb09KWTZjVWo5cFNZLVl6MmZBcXNZbjc3TTZiaTMwcm4teUxNQnpYb2Z30gH_AUFVX3lxTE1TcElVdUhVV0xNYmthTG16YzkwWnVDUW5KWklMMUZWeDFoWHhUNTk3NWcyNnN6ajRJc2U5bnJIUVhxYnNQSXBOV0VXNE0wUDd0dUJ2UmhzaV9lRzRtZF9YeXVhLXBjSXZ4N0JLNUNYd2d4UTdQTl9adjRUVW4yQjZkVkZUNzdmX0hONU52S2xQeWpSR2ZGczRGQS1NSzBCZTE5d3BVQXloRG1NcHhGYzN2aGNPSVR5ZUxTal9DXzg1Zkt6SUtYMmxVSVRnTElWWTFoS1lydmZnN3VWMGVrVEduLXJwejNjN1B3ZDdkblQ5cUh1OElPNm5LNEhCckJycw?oc=5",
       "image": "https://www.business-standard.com"
     },
     {
@@ -101,6 +113,18 @@
     },
     {
       "section": "M&A",
+      "title": "Strategic cross-border acquisitions propel India's M&A values to four-year high in Q2 despite lower deal - The Times of India",
+      "what": "Strategic cross-border acquisitions propel India's M&A values to four-year high in Q2 despite lower deal &nbsp;&nbsp; The Times of India",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Potentially positive",
+      "model": "Review WACC and rate-sensitive assumptions.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQLS1GSldkWVN2Z05fc0R3LWpUMWFTR0VabEFMRVBPOGFKWEFVMFRjb2h3aWNLcFZPdEJPdVpSTnZHT29ZX3E2MVVnVWRjLUxGZTlHWEZOeXI3cWpKUWhCaGk0anM2aTFIWnBUYV84VTJTQTg2Y3BwTXJ4VTNZaHF4allOZ01qV0VYQ09vTzdlSzNZOEdncjZoV1NyUmhwRlRiZVI3c1I4ZVYxUFMzTXV4T0NIQndkQU11alBSV0ZoNVpxZlBpZDR4OUx5UUJ4UWxtNWxoRmxRN2YyeTdjaWJYUzRaSXEzX0NDRWpGQjE5am5FN3R1eC02VWVwSF9YcGRDS0R5UHYtZlpZQ2JKemN2Ym9WSVREVmZtTV9oLVNDaUVmSEs0OUZoN9IBrgJBVV95cUxQWGV5R0x1cGJKbnJ2VUk4RUpNR1E3dzZ5cjV4R3hWaHhJanluQkx2a3N6eGgtVDRJRnBYQjNNNk11aThKTWR6LVFhWWdsa2RoY2NRTEgxblE4SDFIRFM1XzJodmNkbjB2NzJneUNUUWRPYUtNbFB5VWN2aUJUTjY3ME9DOUpfT0ltam10RnpvTk54UGhYMkdDR0NWVk50YUVHVFkydzBkTU9MbGc4QU5uUGEyYnZzdDRiQTBPTmVzZ01JZnNFaUxYa0FLN2RMbjRvYVZoSnl1ejYweHh3THpvVDhSMFV3VmVTMXlDeFYxQk53Z2U1aVUtNWhFajFNdU5lazIxc29nMHJNd3h6WXVFVDMxa1FReWZqdEhYLWkxT2M0MlhRcXVXeVUxTnJxZw?oc=5",
+      "image": "https://timesofindia.indiatimes.com"
+    },
+    {
+      "section": "M&A",
       "title": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report - The New Indian Express",
       "what": "India’s real estate records 32 M&A, PE deals in Q1 2026: Report &nbsp;&nbsp; The New Indian Express",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -113,18 +137,6 @@
     },
     {
       "section": "M&A",
-      "title": "Post-conference report: ‘Mergers and acquisitions in India – a key engine to the $30tn goal’ - International Bar Association | IBA",
-      "what": "Post-conference report: ‘Mergers and acquisitions in India – a key engine to the $30tn goal’ &nbsp;&nbsp; International Bar Association | IBA",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Mixed / needs context",
-      "model": "Review purchase price, funding, synergies and accretion/dilution.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQkIxaDdha0YzNFVFMkxDZzRZSDdKeVNPMGpwUUIxX1JHOGVodXpKdG9sR1NpSWVzMldWb19vWFVFQkFmTnU4UWs4bTZLT3FUeWM3RGg2cnhUbVZUcHAwbWtqNmxPU2tyZ1NQQS1RMW9Mamo4WFJfTW9XUFRZOHNmaVN4R3RtRkROYlJ1U0tjbGFHVHpvdTZLUFNOU0Q?oc=5",
-      "image": "https://www.ibanet.org"
-    },
-    {
-      "section": "M&A",
       "title": "Post-event report: mergers and acquisitions in India: is India the last oasis of hope in a global slowdown? - International Bar Association | IBA",
       "what": "Post-event report: mergers and acquisitions in India: is India the last oasis of hope in a global slowdown? &nbsp;&nbsp; International Bar Association | IBA",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -134,18 +146,6 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGxmbXJtNVB1LTJBeDRJS052eFh1eldDUTRRSGh2M01mNTJwR0c2Y0x2cUZKMnFpZ1gtd2t1b1k2LW5vQWV5Zm9lR1JVX2ZmZllQRkY4OTBLbFpuRmlvTGlQQk9pemZocS1hSU9mMXZsX1hiaW1SUVRRUjhybjJOTm4wTFBsNEM4eHljZnZZQTloR3Z3VFNVMDlmVFRnVERFUWc?oc=5",
       "image": "https://www.ibanet.org"
-    },
-    {
-      "section": "M&A",
-      "title": "Merger and Acquisition Deal Value In India Drops 27% In 2023: Report - NDTV Profit",
-      "what": "Merger and Acquisition Deal Value In India Drops 27% In 2023: Report &nbsp;&nbsp; NDTV Profit",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Mixed / needs context",
-      "model": "Review purchase price, funding, synergies and accretion/dilution.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc3JfdkxMMnhObklzZWM0ZGVBcmxFcnAyVlBQR0R3T1dhcUNjSTNFS3FpZmFmcUVaTzY1TzZFUXlpWFFfRmJEVzJpSG94blByUnlfcFJKTTI4eEpEMXZTa25rSkc3OUk0SFY5ZTB6czZ5anZKLWptVUhRRzNWMk9jZ0RZT3RIUWVFOFl5WDFfYXBZb1pIdTdySjFUN0FqOER1anUwLVZXRk5xSVpHb0l5NtIBuAFBVV95cUxPLThicS01dDFfN2lXOVhJWnMyODBXUVM2UktNRW9IMmN5YUNRN04wUzY2M1ZrbUhlRUpqZmRScTZvWVZKUlJpUXY5N1F1UnhYVXR1aWVnNVM4SnRMaFJWSVlGYU5kZnA2cTl0ZjhaYWIyUDZnYXotcVZkbnpBV3lWSUFSWm1NLUtBNXpFWjFhTEllZVZYS25mcl9DTDI1UHY2czFNN1ducjEwV2xrSkJ0WmFVRllXeHlr?oc=5",
-      "image": "https://www.ndtvprofit.com"
     }
   ],
   "cfa": {
