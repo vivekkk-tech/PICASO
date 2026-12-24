@@ -1,8 +1,20 @@
 {
-  "updated_at": "2026-12-23T10:42:01.093Z",
+  "updated_at": "2026-12-24T10:49:34.944Z",
   "edition": "PICASO — Daily Finance Brief",
   "status": "live",
   "stories": [
+    {
+      "section": "STARTUPS",
+      "title": "Indian AI startup Sarvam has become a unicorn after raising $234 million in the first close of a $300 million Series B funding round led by HCLTech, valuing the company at $1.5 billion. The round was led by HCLTech as a strategic investor, with Bessemer Ven - Instagram",
+      "what": "Indian AI startup Sarvam has become a unicorn after raising $234 million in the first close of a $300 million Series B funding round led by HCLTech, valuing the company at $1.5 billion. The round was led by HCLTech as a strateg…",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Mixed / needs context",
+      "model": "Review WACC and rate-sensitive assumptions.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adzNuSnZLak9ocmItWmUwNlRVQkFseTRoUXJxLUhHeFZIT2FBX0FrUl9Md2FGcWduNEFacmV0Um5mQkFHZ3J0Ujh2ZFQtYW5Gc1E?oc=5",
+      "image": "https://www.instagram.com"
+    },
     {
       "section": "STARTUPS",
       "title": "India records two fintech unicorns, two IPOs and seven acquisitions in H1 2026: Report - bfsi.economictimes.indiatimes.com",
@@ -134,18 +146,6 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVXhrZnFVb19aYTdQNFF2ZWxjeXliVVpvMWc2OEIyOGhEVno0V0RldGRFMEFTOHoyU1g0LWwteDZURV9nOHp3OXBGUUd3V2x5ZG4tVFIzaVR4S0lGdlR4MVVKT0pNMlB3bjhXbWdhNEtmSWRadzJ3UkhmSHBzY3B3MWVpd2NSXzNBaGI0emYzOFF6UFNlQzBIZnctOWRQSWNYRFR3NjktVGlBS0lPbk4xVHkyUDNrakhjNFJ2bktteDZuTzlySTB3QnVESDFyUQ?oc=5",
       "image": "https://www.linkedin.com"
-    },
-    {
-      "section": "M&A",
-      "title": "Post-conference report: ‘Mergers and acquisitions in India – a key engine to the $30tn goal’ - International Bar Association | IBA",
-      "what": "Post-conference report: ‘Mergers and acquisitions in India – a key engine to the $30tn goal’ &nbsp;&nbsp; International Bar Association | IBA",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Mixed / needs context",
-      "model": "Review purchase price, funding, synergies and accretion/dilution.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQkIxaDdha0YzNFVFMkxDZzRZSDdKeVNPMGpwUUIxX1JHOGVodXpKdG9sR1NpSWVzMldWb19vWFVFQkFmTnU4UWs4bTZLT3FUeWM3RGg2cnhUbVZUcHAwbWtqNmxPU2tyZ1NQQS1RMW9Mamo4WFJfTW9XUFRZOHNmaVN4R3RtRkROYlJ1U0tjbGFHVHpvdTZLUFNOU0Q?oc=5",
-      "image": "https://www.ibanet.org"
     }
   ],
   "cfa": {
