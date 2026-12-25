@@ -1,20 +1,8 @@
 {
-  "updated_at": "2026-12-24T10:49:34.944Z",
+  "updated_at": "2026-12-25T10:58:29.199Z",
   "edition": "PICASO — Daily Finance Brief",
   "status": "live",
   "stories": [
-    {
-      "section": "STARTUPS",
-      "title": "Indian AI startup Sarvam has become a unicorn after raising $234 million in the first close of a $300 million Series B funding round led by HCLTech, valuing the company at $1.5 billion. The round was led by HCLTech as a strategic investor, with Bessemer Ven - Instagram",
-      "what": "Indian AI startup Sarvam has become a unicorn after raising $234 million in the first close of a $300 million Series B funding round led by HCLTech, valuing the company at $1.5 billion. The round was led by HCLTech as a strateg…",
-      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
-      "impact": "Mixed / needs context",
-      "model": "Review WACC and rate-sensitive assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adzNuSnZLak9ocmItWmUwNlRVQkFseTRoUXJxLUhHeFZIT2FBX0FrUl9Md2FGcWduNEFacmV0Um5mQkFHZ3J0Ujh2ZFQtYW5Gc1E?oc=5",
-      "image": "https://www.instagram.com"
-    },
     {
       "section": "STARTUPS",
       "title": "India records two fintech unicorns, two IPOs and seven acquisitions in H1 2026: Report - bfsi.economictimes.indiatimes.com",
@@ -26,6 +14,18 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxONnpab2tlVVBYSU9xekxPbzhiLUN6YVlOMVByNUFyVGVRakNnUnI4aHQ3Mm85Q01wVkRpVUltR3l5akxkLWIzT0hFWWpVXzlTakhkamUxcWVGR0M2Z09xLUNQRS1LeFF1ZlFwVHNmTmxiMUtlbWZFMGJzLW5BT1I5Y1FSbU94cmdyd2tDcmUzc2ZXRnFMM2QwZ1pILUZLWkxPYTZJRlNKZ21tNmZOVUw4UmZ3d1VaTXJSMHVpQVZ0SmlSU3ppTkJ4V09wLUE3NmVJWG5LMWlTaEp3U2xhbTZz0gHkAUFVX3lxTFBCVlQxRVFEampFUWhWLWxDTnhPY1lKNmtZMWVVYVJ1VmZHSlZqNUpvZFFJSy1rMXRjNUNTbmg5cnM3RUdRRWVubEZ2M2lnSEJSS3NlTWJ3TDJoeG1qdlF1WUlkOS1PUGJYMFpzc2M5X24xTjRkbmdUZHhVN2pzMW5LRjhCSnp3aXR0YkFLcV9uSTJLYWNiWTJkWmpOLTZVNl9rWjdlRE92eHV1T3JxX3hKUm1ZTUpKTjlYZ2tCVWwxOE5BN1VkLVdLeGcwd29zcnNpN1dmQ1ZOeUFNZnIwbHhqb3hwMA?oc=5",
       "image": "https://bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "section": "STARTUPS",
+      "title": "Indian AI startup Sarvam has become a unicorn after raising $234 million in the first close of a $300 million Series B funding round led by HCLTech, valuing the company at $1.5 billion. The round was led by HCLTech as a strategic investor, with Bessemer Ven - Instagram",
+      "what": "Indian AI startup Sarvam has become a unicorn after raising $234 million in the first close of a $300 million Series B funding round led by HCLTech, valuing the company at $1.5 billion. The round was led by HCLTech as a strateg…",
+      "why": "Funding headlines matter less than growth, burn, runway and unit economics.",
+      "impact": "Mixed / needs context",
+      "model": "Review WACC and rate-sensitive assumptions.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1adzNuSnZLak9ocmItWmUwNlRVQkFseTRoUXJxLUhHeFZIT2FBX0FrUl9Md2FGcWduNEFacmV0Um5mQkFHZ3J0Ujh2ZFQtYW5Gc1E?oc=5",
+      "image": "https://www.instagram.com"
     },
     {
       "section": "M&A",
@@ -53,18 +53,6 @@
     },
     {
       "section": "M&A",
-      "title": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge - Fortune India",
-      "what": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge &nbsp;&nbsp; Fortune India",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Potentially positive",
-      "model": "Review WACC and rate-sensitive assumptions.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjZ0X3ZHNVZtbzFPbURyNVNKRkZQdjU1clozV1BQZlZOU0N2TTgya3JlUVhjeUxWRW8wTFVlLXFpUlFMOGpzdlc0cy1pRTB6MThCem9ZY2k0akQ4R2N4ZVBlRGFLUzZMTUh1cVBQZ2x6UktVRVl5T0xYSW5CMDU1S0o1OTRiNjY0T3B5LU5hUThqN3ZzazY4eEMzUURSY1VvZVVlSzA1emVXM3V5SlBwLThOWHhKdmlId2NUNmJkV2k1VnozWjRaRDJTSUpVSUJZVHQzQmgtUEJDQdIB5wFBVV95cUxNWVhXUkxrbFhtSHA0NzZGTHdtR01TTmRBcWNLX3h2SVA0RGE4SnJQZFFwb3hSZXRWRTFLeU5BN1p4c3dUWEZuV3Fpdjk4VDZZbllwV3FoZG4wUFNUeXBlWFZzNVZsRmZLTjZ0MEFVb3JrOXdGQ0NhcW1OWUo3bzJKWS01UUx6MGpzR2FyMWRvNWNLd013dFg0cWltU25md25XQ3ZFcm51Yzk2RWFhd05udVFwbFRmZldmMksySDhuREh1NkRjMEFKQ2ZKdXZPNkVHaDlMeldYNWNZVmFLRG14LWlNTVh4Smc?oc=5",
-      "image": "https://www.fortuneindia.com"
-    },
-    {
-      "section": "M&A",
       "title": "Mergers and acquisitions offer India Inc an opportunity but success hinges on execution in line with a business strategy - Livemint",
       "what": "Mergers and acquisitions offer India Inc an opportunity but success hinges on execution in line with a business strategy &nbsp;&nbsp; Livemint",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -74,6 +62,18 @@
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxORUE5ZEwzTjA1THVfZTdwNnM3LU1VMUd0UHZVZ0NkeTc5VW9abkswTVhzdlZ1S3FDc1hkRGFadFRCWkhXVlNuUTZZREQ2ZGRpVzFlalBmc0NMd3VnS2ZlZWkxc09sR0YzM2tpMHlDd1l0RHBlMS1nR1BuX0tkTEI1SWpoMkdKWVRXS2dWcmtVNEVnSjdHNzczQzB1XzBZaWVKVVBIb05mSWdnS2Q4X3ppVW1fVXdJU0xqenRrMmJPcUZzU05WR1laR0FmS3JKZVpCMVpTUld0LUo1MHlQOEVOZHh1bUbSAeoBQVVfeXFMTVJ0SmtDd08xZzJXTFcweS1hdFFHUllNU2JxR2hOanJIOTd4NXBQM2NxZUEzcnpaWlVKZkx0Qlg1SDE1cnpKUmdjaWF1T1luQkRBWmtnQndvSVF1U0hpcmMwQlc5dm16QldRSmZETjg1ZXpnWndVa25iWWdXd2JMQW5FWFN2NExmNFZMMENmWGZQQkpBQ1ZjYm5SNW9IcXFNMmY4YWNxT0NDLXFxbEtqMlRrNVpQOWMxcDI1MVJudUlLX1M3YTdiT1VUVXRWOGc0a1NmN1VXbVd5RzQtVzZjUkZiSXJXLXZTdDdR?oc=5",
       "image": "https://www.livemint.com"
+    },
+    {
+      "section": "M&A",
+      "title": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge - Fortune India",
+      "what": "India Inc clocks $11 billion worth of deals in May; M&A, PE activity moderates after April surge &nbsp;&nbsp; Fortune India",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Potentially positive",
+      "model": "Review WACC and rate-sensitive assumptions.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQdjZ0X3ZHNVZtbzFPbURyNVNKRkZQdjU1clozV1BQZlZOU0N2TTgya3JlUVhjeUxWRW8wTFVlLXFpUlFMOGpzdlc0cy1pRTB6MThCem9ZY2k0akQ4R2N4ZVBlRGFLUzZMTUh1cVBQZ2x6UktVRVl5T0xYSW5CMDU1S0o1OTRiNjY0T3B5LU5hUThqN3ZzazY4eEMzUURSY1VvZVVlSzA1emVXM3V5SlBwLThOWHhKdmlId2NUNmJkV2k1VnozWjRaRDJTSUpVSUJZVHQzQmgtUEJDQdIB5wFBVV95cUxNWVhXUkxrbFhtSHA0NzZGTHdtR01TTmRBcWNLX3h2SVA0RGE4SnJQZFFwb3hSZXRWRTFLeU5BN1p4c3dUWEZuV3Fpdjk4VDZZbllwV3FoZG4wUFNUeXBlWFZzNVZsRmZLTjZ0MEFVb3JrOXdGQ0NhcW1OWUo3bzJKWS01UUx6MGpzR2FyMWRvNWNLd013dFg0cWltU25md25XQ3ZFcm51Yzk2RWFhd05udVFwbFRmZldmMksySDhuREh1NkRjMEFKQ2ZKdXZPNkVHaDlMeldYNWNZVmFLRG14LWlNTVh4Smc?oc=5",
+      "image": "https://www.fortuneindia.com"
     },
     {
       "section": "M&A",
@@ -89,18 +89,6 @@
     },
     {
       "section": "M&A",
-      "title": "India's M&A deal value reaches $60.2 billion in 2025, BFSI adds the largest share: Report - bfsi.economictimes.indiatimes.com",
-      "what": "India's M&A deal value reaches $60.2 billion in 2025, BFSI adds the largest share: Report &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
-      "why": "The key questions are price, funding, strategic logic and integration risk.",
-      "impact": "Potentially positive",
-      "model": "Do not change the model automatically; identify the economic driver first.",
-      "reading_time": "20",
-      "source": "Google News",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFJoVURxZWlEY3hqWTRDWW1ERG5HclBNVUZzLUlUcFI4UkxwVmo2NW5sWXZTUGJ0VTh1cDRGb2Z4S3pPbFZXaHc4Y0xKcmUwWDdrRkZUSFd3N2FhR1g0Y2RkYnJOalFHWTFzNVVDTXp5ampmelRXUUZXSkxmd3Fzb2VKYmdlTEtaQklycDZCXzFZQ0pZZmc1MHp5a1F6Rk8tdE1oVjJMc1EzTUd5bWZJRG9sSmJmU2JoRTFqZXUxZnVuUdIBxwFBVV95cUxOcTJhRkJ2YjFzbC1JWExoZDI2dXZtMklmcllCZUowM2NlMGk2ekNsbnlta3RSVzV1S3pvOHJ6eEpQTkpwczVLdHFyb3o1VlNaOFluODFEVFI3MlpfMWlNLWlJbW12ZDVxOFI5YXJKQ2xPQXpvY01mUnR3TG9GNnhyRFNOXzFvSkRuUDN3S3VDQ1ZTWm1mRFFRdkxDaHJKSkFzZVgwQUxSd0xDR0RJQU5XeVJPX0d4LXNGMGNaM1UyQk9obm42cXlR?oc=5",
-      "image": "https://bfsi.economictimes.indiatimes.com"
-    },
-    {
-      "section": "M&A",
       "title": "India’s BFSI sector records 54 acquisitions in FY26 as deal activity accelerates: Tracxn - bfsi.economictimes.indiatimes.com",
       "what": "India’s BFSI sector records 54 acquisitions in FY26 as deal activity accelerates: Tracxn &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
       "why": "The key questions are price, funding, strategic logic and integration risk.",
@@ -109,6 +97,18 @@
       "reading_time": "20",
       "source": "Google News",
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQank5YWJaa0xIZ2VqTjMtR1JmYzZQQnNOOUNWOFhiZGlodi1tUUdPVFpMXzU1cU9aUWd1eVBDRGtxZXIyZ0NzaXc4ZGktWDZTb3lGMnJxUzZmN29WMDl3dVBaRzJMR3YyYi1YWHBRSW4wdVlBODVpR1Z3bXRqcXBqWDhjWjVydTczMlFUcG81RTJMV0Q3elRwVUdDbDFhNTZ6OWViUThiMC1mV0hIMUMzNHVXVzNrV3BOenVoWjFHS3cwd0hmNk5ZdnJsLThUTU5uc0pXQ3JsUXlkd9IB3wFBVV95cUxNMTZOQ3J3NllucnZwb08xWDhiUVNWajZLT1BxYS1yTVJjV2NPRjd4TmkxUDJwaU9SaGp5S1JCMU00QmR0cXdCWUhCY19FLTR6Tzd3dHFxMmlrdE9mYWlMNlJxc1VnSXFPbkJQN2g2V1dVRU5UbWlqOU9sQ3ZtdWZBbXNjN2hkMW10UTFmUGZORjdQdF9CT1JFcy1PbVZ1MGpKVXlyT2FRc3VKcGhqSm1aTVpPeDRaRmh3ZG5TczdadC1oYm9HVXdzOWpoSW9kcUxYU0RfVWxHX0ZMLUxUYXNR?oc=5",
+      "image": "https://bfsi.economictimes.indiatimes.com"
+    },
+    {
+      "section": "M&A",
+      "title": "India's M&A deal value reaches $60.2 billion in 2025, BFSI adds the largest share: Report - bfsi.economictimes.indiatimes.com",
+      "what": "India's M&A deal value reaches $60.2 billion in 2025, BFSI adds the largest share: Report &nbsp;&nbsp; bfsi.economictimes.indiatimes.com",
+      "why": "The key questions are price, funding, strategic logic and integration risk.",
+      "impact": "Potentially positive",
+      "model": "Do not change the model automatically; identify the economic driver first.",
+      "reading_time": "20",
+      "source": "Google News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQaFJoVURxZWlEY3hqWTRDWW1ERG5HclBNVUZzLUlUcFI4UkxwVmo2NW5sWXZTUGJ0VTh1cDRGb2Z4S3pPbFZXaHc4Y0xKcmUwWDdrRkZUSFd3N2FhR1g0Y2RkYnJOalFHWTFzNVVDTXp5ampmelRXUUZXSkxmd3Fzb2VKYmdlTEtaQklycDZCXzFZQ0pZZmc1MHp5a1F6Rk8tdE1oVjJMc1EzTUd5bWZJRG9sSmJmU2JoRTFqZXUxZnVuUdIBxwFBVV95cUxOcTJhRkJ2YjFzbC1JWExoZDI2dXZtMklmcllCZUowM2NlMGk2ekNsbnlta3RSVzV1S3pvOHJ6eEpQTkpwczVLdHFyb3o1VlNaOFluODFEVFI3MlpfMWlNLWlJbW12ZDVxOFI5YXJKQ2xPQXpvY01mUnR3TG9GNnhyRFNOXzFvSkRuUDN3S3VDQ1ZTWm1mRFFRdkxDaHJKSkFzZVgwQUxSd0xDR0RJQU5XeVJPX0d4LXNGMGNaM1UyQk9obm42cXlR?oc=5",
       "image": "https://bfsi.economictimes.indiatimes.com"
     },
     {
